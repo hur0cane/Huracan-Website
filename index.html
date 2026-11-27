@@ -1,0 +1,1317 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0820">
+  <meta name="description" content="HURACAN DESIGN — независимый графический и motion-дизайнер. Логотипы, motion, графика и сайты. Заказ в Telegram.">
+  <title>HURACAN DESIGN — графика, motion, digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash) { document.documentElement.classList.add('has-splash'); window.__sp = setTimeout(() => document.documentElement.classList.remove('has-splash'), 5000); }</script>
+  <style>
+@property --scene{syntax:'<color>';inherits:true;initial-value:#C724B1}
+:root{
+  color-scheme:dark;
+  --bg:#0B0820;--bg-2:#130F40;--surface:#1C1650;
+  --white:#FFFFFF;--rose:#FF7EE3;--carmine:#9A2AA0;--scarlet:#C724B1;--wine:#5B2A86;--ink:#130F40;
+  --text:#F3EEFF;--muted:#BDB3DC;--quiet:#9186B8;--line:rgba(243,238,255,.12);
+  --grad:linear-gradient(105deg,var(--scarlet),var(--carmine) 55%,var(--wine));
+  --s1:8px;--s3:24px;--section:clamp(36px,3.8vw,48px); --ui:.2s;--ease:cubic-bezier(.2,.75,.25,1);
+  --max:1180px;--gutter:clamp(20px,4vw,48px);--header:76px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 12px);background:var(--bg)}
+body{margin:0;color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.6;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--white);outline-offset:4px}
+.wrap{width:min(var(--max),calc(100% - var(--gutter)*2));margin-inline:auto}
+
+.ambient{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,var(--bg),var(--bg-2) 50%,var(--bg))}
+.ambient i{position:absolute;width:90vmax;height:90vmax;border-radius:50%;will-change:transform}
+.ambient i:first-child{top:-52vmax;right:-34vmax;background:radial-gradient(closest-side,rgba(199,36,177,.2),rgba(154,42,160,.13) 45%,transparent)}
+.ambient i:nth-child(2){top:45vh;left:-55vmax;background:radial-gradient(closest-side,rgba(91,42,134,.25),transparent)}
+
+.glass{
+  background:linear-gradient(135deg,rgba(240,232,255,.09),rgba(28,22,80,.48) 40%,rgba(28,22,80,.62));
+  -webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);
+  border:1px solid rgba(240,232,255,.13);
+  box-shadow:inset 0 1px 0 rgba(240,232,255,.2),0 18px 45px rgba(0,0,0,.28);
+}
+
+.site-header{height:var(--header);position:fixed;inset:0 0 auto;z-index:30}
+.site-header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(11,8,32,.68);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(240,232,255,.11);box-shadow:inset 0 -1px 0 rgba(255,126,227,.05)}
+.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:var(--s3)}
+.brand{display:inline-flex;align-items:center;gap:var(--s1);min-height:44px;font-size:12px;font-weight:800;letter-spacing:.14em;white-space:nowrap}
+.brand-logo{width:36px;height:36px;flex:0 0 auto;border-radius:10px;background:#000 url("data:image/webp;base64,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") center/cover}
+.brand em{font-style:normal;color:var(--rose)}
+.nav{display:flex;gap:clamp(16px,2.4vw,32px)}
+.nav a{position:relative;padding:var(--s1) 0;font-size:13px;font-weight:700;color:var(--muted);transition:color var(--ui)}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--rose),var(--scarlet),var(--wine));transform:scaleX(0);transform-origin:left;transition:transform var(--ui) var(--ease)}
+.nav a:hover,.nav a:focus-visible{color:var(--text)}
+.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--rose),var(--scarlet) 55%,var(--wine));transform:scaleX(0);transform-origin:left}
+
+.button{min-height:48px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);border:1px solid transparent;border-radius:999px;font-size:13px;font-weight:800;text-align:center;transition:transform var(--ui) var(--ease),background-color var(--ui),border-color var(--ui),box-shadow var(--ui)}
+.button:hover{transform:translateY(-2px)}
+.button:active{transform:translateY(0);box-shadow:0 0 0 3px rgba(154,42,160,.55)}
+.button-primary{background:var(--white);color:var(--ink)}
+.button-primary:hover{background:#FFE3F9;box-shadow:0 10px 30px rgba(199,36,177,.4)}
+.button-secondary{border-color:rgba(243,238,255,.2);color:var(--text)}
+.button-secondary:hover{border-color:var(--carmine);background:rgba(154,42,160,.14)}
+
+.menu-toggle{display:none;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--text);align-items:center;justify-content:center}
+.menu-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.menu-toggle .i-close,.menu-toggle[aria-expanded="true"] .i-open{display:none}
+.menu-toggle[aria-expanded="true"] .i-close{display:block}
+.menu-toggle[aria-expanded="true"]{border-color:var(--carmine);background:rgba(154,42,160,.18)}
+.mobile-nav{display:none}
+
+main{padding-top:var(--header);overflow-x:clip}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--rose);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow::before{content:"";width:30px;height:2px;flex:0 0 auto;background:var(--grad)}
+
+.hero{min-height:min(760px,calc(100svh - var(--header)));padding-block:64px var(--section);display:grid;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,64px);align-items:center}
+.hero-grid>*{min-width:0}
+h1{margin:var(--s3) 0;font-size:clamp(42px,5.3vw,74px);line-height:1;letter-spacing:-.065em;font-weight:800;text-wrap:balance}
+h1 .accent,h2 .accent{color:var(--scarlet)}
+.hero-copy{max-width:500px;color:var(--muted);font-size:16px;text-wrap:pretty}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-meta{display:flex;gap:48px;margin-top:48px;color:var(--quiet);font-size:12px}
+.hero-meta strong{display:block;color:var(--text);font-size:26px;line-height:1.3;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.hero-meta .price{color:var(--rose)}
+
+.stage{--scene:var(--rose);position:relative;height:540px;perspective:1100px;transition:--scene .3s}
+.stage-glow{position:absolute;inset:-6% -4%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--scene) 58%,transparent),rgba(154,42,160,.4) 36%,rgba(91,42,134,.28) 62%,rgba(28,22,80,.14) 80%,transparent);will-change:transform}
+.scene{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(3deg) rotateY(-9deg);animation:breathe 6s ease-in-out infinite}
+.layer{position:absolute;display:block;transform:translate3d(var(--mx,0px),var(--my,0px),var(--z)) rotateX(calc(var(--rx,0deg) + var(--tx,0deg))) rotateY(calc(var(--ry,0deg) + var(--ty,0deg))) rotateZ(calc(var(--rz,0deg) + var(--tz,0deg)))}
+.plate-wine{--z:-110px;width:56%;height:66%;left:36%;top:4%;border-radius:28px;background:linear-gradient(150deg,var(--wine),#2A1250 85%);--rz:9deg}
+.plate-carmine{--z:-45px;width:52%;height:64%;left:3%;top:24%;border-radius:24px;background:linear-gradient(155deg,var(--carmine),var(--wine) 75%,#231046);--rz:-9deg;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.orbit{left:var(--l);top:var(--t);width:var(--w);aspect-ratio:1;border-radius:50%;border:1px solid color-mix(in srgb,var(--scene) 40%,transparent);border-top:2px solid var(--scene);border-right-color:rgba(240,232,255,.5);pointer-events:none}
+.orbit::after{content:"";position:absolute;width:9px;height:9px;left:13%;top:13%;border-radius:50%;background:var(--white);box-shadow:0 0 14px 4px var(--scene)}
+.orbit-back{--z:-90px;--rx:70deg;--ry:-14deg;--rz:-20deg;--l:-3%;--t:-8%;--w:104%}
+.orbit-mid{--z:15px;--rx:74deg;--ry:16deg;--rz:24deg;--l:4%;--t:9%;--w:92%}
+.orbit-front{--z:120px;--rx:78deg;--ry:-6deg;--rz:-8deg;--l:13%;--t:42%;--w:76%}
+.card{--z:10px;width:50%;height:62%;left:5%;top:13%;padding:14px;display:flex;flex-direction:column;gap:12px;border-radius:20px;border:1px solid rgba(240,232,255,.16);background:linear-gradient(150deg,#261F5A,var(--surface) 45%,#130F40);box-shadow:0 35px 80px rgba(0,0,0,.5)}
+.card-row{display:flex;justify-content:space-between;gap:var(--s1);color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.14em}
+.art{transition:filter .3s;position:relative;flex:1;display:grid;place-items:center;overflow:hidden;border-radius:12px;background:radial-gradient(ellipse at 22% 12%,rgba(255,126,227,.95),transparent 46%),linear-gradient(155deg,var(--carmine) 15%,var(--wine) 60%,#170A3A)}
+.art::after{content:"";position:absolute;inset:12px;border:1px solid rgba(240,232,255,.28);border-radius:7px}
+.stage[data-active=motion] .art{filter:hue-rotate(-12deg) saturate(1.2)}
+.stage[data-active=digital] .art{filter:saturate(.8) brightness(.82)}
+.stage .card,.stage .plate-wine,.stage .plate-carmine{transition:rotate .3s var(--ease),scale .3s var(--ease)}
+.stage[data-active=motion] .card{rotate:-6deg}
+.stage[data-active=motion] .plate-wine{rotate:10deg}
+.stage[data-active=digital] .card{scale:.94}
+.stage[data-active=digital] .plate-carmine{rotate:9deg}
+.art b{font-size:clamp(56px,6vw,84px);line-height:1;letter-spacing:-.1em;margin-right:18%;text-shadow:0 12px 30px rgba(18,0,40,.55)}
+
+.object-phone{--z:65px;--ry:5deg;right:3%;top:2%;width:250px;height:500px;padding:7px;border-radius:40px;background:linear-gradient(145deg,#5A4F86,#1C1650 22%,#0A0820 75%,#3A3270);box-shadow:0 35px 80px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.18)}
+.phone-screen{position:relative;height:100%;display:flex;flex-direction:column;overflow:hidden;border-radius:33px;background:radial-gradient(circle at 90% 20%,rgba(91,42,134,.28),transparent 55%),#130F40}
+.phone-island{position:absolute;top:8px;left:50%;width:72px;height:20px;margin-left:-36px;border-radius:20px;background:#000;z-index:1}
+.chat-head{display:flex;align-items:center;gap:8px;padding:36px 12px 10px;background:var(--surface);border-bottom:1px solid var(--line)}
+.chat-head .brand-logo{width:32px;height:32px;border-radius:50%}
+.chat-head strong{display:block;font-size:11px;line-height:1.35;letter-spacing:.03em}
+.chat-head small{display:block;color:var(--muted);font-size:9.5px;line-height:1.35}
+.chat-feed{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:10px;overflow:hidden}
+.msg{max-width:86%;flex:0 0 auto;padding:8px 10px;border-radius:14px;font-size:11.5px;line-height:1.45;animation:msg-in .24s var(--ease)}
+.msg[hidden]{display:none}
+.msg-client{align-self:flex-end;border-bottom-right-radius:4px;background:linear-gradient(140deg,var(--carmine),var(--wine))}
+.msg-studio{align-self:flex-start;border-bottom-left-radius:4px;background:#2A2260}
+.msg-studio b{color:#FF9BEA;white-space:nowrap}
+.typing{display:flex;align-items:center;gap:4px;color:var(--muted);font-size:10.5px}
+.typing[hidden]{display:none}
+.typing i{width:4px;height:4px;border-radius:50%;background:var(--rose);animation:dot .75s ease-in-out infinite}
+.typing i:nth-of-type(2){animation-delay:.12s}.typing i:nth-of-type(3){animation-delay:.24s}
+@keyframes dot{40%{transform:translateY(-4px)}0%,80%,100%{opacity:.45}}
+.chat-input i.is-sending{animation:send .28s var(--ease)}
+@keyframes send{50%{transform:translateY(-3px) scale(1.18);box-shadow:0 0 0 6px rgba(255,126,227,.38),0 0 18px var(--scarlet)}}
+.is-paused .typing i{animation-play-state:paused}
+.chat-input{display:flex;align-items:center;gap:8px;padding:8px 10px 14px;background:var(--surface)}
+.chat-input span{flex:1;padding:6px 12px;border-radius:20px;background:#130F40;color:var(--quiet);font-size:10.5px}
+.chat-input i{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--scarlet);color:var(--white);font-style:normal;font-size:13px;font-weight:800}
+@keyframes msg-in{from{opacity:0;transform:translateY(8px) scale(.97)}}
+@keyframes breathe{50%{translate:0 -8px}}
+.is-paused .scene{animation-play-state:paused}
+.stage-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--quiet);font-size:11px}
+.pause-button{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:11px;font-weight:700;transition:border-color var(--ui),color var(--ui)}
+.pause-button:hover{border-color:var(--carmine);color:var(--text)}
+
+.marquee{overflow:hidden;border-block:1px solid rgba(255,255,255,.2);background:linear-gradient(90deg,var(--wine),var(--carmine) 50%,var(--wine));color:var(--white)}
+.marquee-track{display:flex;width:max-content;animation:marquee 90s linear infinite}
+.marquee-group{display:flex;flex:0 0 auto;margin:0;padding:0;list-style:none}
+.marquee-group li{display:flex;align-items:center;gap:24px;padding:14px 0 14px 24px;font-size:12px;font-weight:800;letter-spacing:.14em;white-space:nowrap}
+.marquee-group li::after{content:"·";color:var(--white);font-size:18px;line-height:1}
+@keyframes marquee{to{transform:translate3d(-50%,0,0)}}
+.is-paused .marquee-track,.marquee:hover .marquee-track{animation-play-state:paused}
+
+.section{padding-block:var(--section)}
+.section-head{margin-bottom:32px;display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s3)}
+h2{margin-top:var(--s1);font-size:clamp(32px,4.4vw,56px);line-height:1.1;letter-spacing:-.055em;font-weight:800;text-wrap:balance}
+.line{display:block;overflow:hidden;padding-block:.18em;margin-block:-.18em}
+.line>span{display:block}
+.section-note{max-width:400px;color:var(--muted);font-size:14px}
+
+.works-row::before,.works-row::after{content:"";position:absolute;left:0;top:-1px;width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--white) 45%,var(--scarlet) 65%,transparent);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.works-row::after{top:auto;bottom:-1px;transform-origin:right}
+.works-row.is-visible::before,.works-row:hover::after,.works-row:focus-within::after{transform:scaleX(1)}
+.works-row{position:relative;padding:var(--s3) 0;display:flex;align-items:center;justify-content:space-between;gap:var(--s3);border-block:1px solid;border-image:linear-gradient(90deg,var(--carmine),var(--wine) 35%,var(--line) 75%) 1}
+.works-row p{max-width:640px;color:var(--muted);font-size:15px}
+.works-row .button{flex:0 0 auto}
+
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--s3);border-top:1px solid var(--line)}
+.service{transition:transform var(--ui) var(--ease),box-shadow var(--ui);position:relative;isolation:isolate;display:flex;flex-direction:column;padding:var(--s3) 12px;border-bottom:1px solid var(--line)}
+.service::before{content:"";position:absolute;top:-1px;left:0;width:100%;height:1px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.service::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(154,42,160,.18),transparent 85%);opacity:0;transition:opacity var(--ui)}
+@media(hover:hover){.service:hover{transform:translateY(-4px);box-shadow:inset 1px 0 0 rgba(240,232,255,.2),0 4px 0 -1px var(--wine),0 18px 30px -12px rgba(199,36,177,.5)}.service:hover::before{transform:scaleX(1)}.service:hover::after{opacity:1}.service:hover .from{color:var(--white)}.service:hover svg{stroke:var(--rose);transform:translateY(-3px) rotate(8deg)}}
+.service .from{margin-top:auto;padding-top:12px;color:var(--rose);font-size:13px;font-weight:800}
+.service-top{display:flex;justify-content:space-between;align-items:center;color:var(--quiet);font-size:11px;font-weight:800}
+.service svg{width:24px;height:24px;fill:none;transition:stroke var(--ui),transform var(--ui) var(--ease);stroke:var(--muted);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.service h3{margin:var(--s3) 0 var(--s1);font-size:16px;line-height:1.35;letter-spacing:-.02em}
+.service p{color:var(--muted);font-size:13px}
+
+.mode-pin{padding-block:var(--section)}
+.is-pinned{height:240vh}
+.is-pinned .mode-pin{position:sticky;top:var(--header);min-height:calc(100vh - var(--header));display:flex;flex-direction:column;justify-content:center;padding-block:var(--s3)}
+.mode-grid{--scene:var(--rose);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;margin-top:var(--s3);transition:--scene .3s}
+.mode-grid>*{min-width:0}
+.mode-switch{display:inline-flex;gap:4px;padding:5px;border-radius:999px;max-width:100%}
+.mode-button{min-height:44px;padding:8px 18px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--muted);font-size:13px;font-weight:800;line-height:1.3;transition:background-color var(--ui),border-color var(--ui),color var(--ui)}
+.mode-button:hover{color:var(--text)}
+.mode-button[aria-pressed="true"]{color:var(--text);background:rgba(154,42,160,.34);border-color:var(--carmine);box-shadow:inset 0 1px 0 rgba(240,232,255,.18)}
+.mode-description{max-width:520px;min-height:3.4em;margin-top:var(--s3);color:var(--muted);font-size:15px}
+.mode-word{margin-top:var(--s3);font-size:clamp(34px,5.4vw,72px);font-weight:800;letter-spacing:-.065em;line-height:1.04}
+.mode-word .dot{color:var(--scene);text-shadow:0 0 18px var(--scene),0 0 2px rgba(255,225,250,.6)}
+.mode-count{margin-top:var(--s3);color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.12em}
+.viz{position:relative;height:420px;perspective:900px;isolation:isolate}
+.viz::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--scene) 55%,transparent),rgba(91,42,134,.2) 55%,rgba(28,22,80,.2) 75%,transparent)}
+.viz-object{position:absolute;width:320px;height:320px;left:50%;top:50%;margin:-160px;transform-style:preserve-3d;transform:rotateX(6deg) rotateY(-16deg)}
+.s{position:absolute;display:block;transform-style:preserve-3d;box-shadow:inset 2px 2px 0 rgba(255,255,255,.3),inset -4px -4px 10px rgba(0,0,0,.34),2px 2px 0 #3E1D63,4px 4px 0 #351757,6px 6px 0 #2B1247,8px 8px 0 #220E3A,10px 10px 0 #190A2D,18px 22px 30px rgba(0,0,0,.45);border:1px solid transparent;transition:left .3s var(--ease),top .3s var(--ease),width .3s var(--ease),height .3s var(--ease),transform .3s var(--ease),border-radius .3s var(--ease),background-color .3s,border-color .3s}
+.viz-ring{position:absolute;inset:-18px;border-radius:50%;border:1px solid color-mix(in srgb,var(--scene) 60%,transparent);border-top:2px solid var(--scene);transform:rotateX(74deg) rotateZ(-24deg);transition:transform .3s var(--ease)}
+.viz-ring+.viz-ring{inset:22px;transform:rotateY(68deg) rotateX(18deg)}
+[data-active=motion] .viz-ring{transform:rotateX(62deg) rotateZ(48deg)}
+[data-active=motion] .viz-ring+.viz-ring{transform:rotateY(52deg) rotateX(-30deg)}
+[data-active=digital] .viz-ring{transform:rotateX(80deg) rotateZ(0deg)}
+[data-active=digital] .viz-ring+.viz-ring{transform:rotateY(82deg) rotateX(0deg)}
+.s1{left:40px;top:40px;width:240px;height:240px;border-radius:48px;background-color:#1C1650;border-color:rgba(240,232,255,.18);transform:translateZ(-40px)}
+.s2{left:80px;top:74px;width:46px;height:172px;border-radius:8px;background-color:var(--carmine);transform:translateZ(25px) skewX(-10deg)}
+.s3{left:194px;top:74px;width:46px;height:172px;border-radius:8px;background-color:var(--wine);transform:translateZ(25px) skewX(-10deg)}
+.s4{left:100px;top:140px;width:120px;height:40px;border-radius:6px;background-color:var(--white);transform:translateZ(60px) rotate(-18deg)}
+.s5{left:250px;top:236px;width:34px;height:34px;border-radius:50%;background-color:var(--white);transform:translateZ(90px)}
+[data-active=motion] .s1{left:20px;top:20px;width:280px;height:280px;border-radius:50%;background-color:transparent;box-shadow:none;border-color:var(--carmine);transform:rotateX(70deg) rotateZ(20deg)}
+[data-active=motion] .s2{left:58px;top:94px;width:132px;height:132px;border-radius:30px;background-color:var(--wine);transform:translateZ(-60px) rotate(-24deg)}
+[data-active=motion] .s3{left:92px;top:94px;width:132px;height:132px;border-radius:30px;background-color:var(--carmine);transform:translateZ(5px) rotate(-6deg)}
+[data-active=motion] .s4{left:130px;top:94px;width:132px;height:132px;border-radius:30px;background-color:var(--white);transform:translateZ(75px) rotate(14deg)}
+[data-active=motion] .s5{left:176px;top:140px;width:40px;height:40px;background-color:var(--wine);transform:translateZ(110px)}
+[data-active=digital] .s1{left:0;top:46px;width:296px;height:216px;border-radius:18px;transform:translateZ(-30px)}
+[data-active=digital] .s2{left:20px;top:92px;width:164px;height:96px;border-radius:12px;background-color:var(--wine);transform:translateZ(20px)}
+[data-active=digital] .s3{left:20px;top:200px;width:256px;height:42px;border-radius:10px;background-color:var(--carmine);transform:translateZ(35px)}
+[data-active=digital] .s4{left:198px;top:92px;width:78px;height:28px;border-radius:20px;background-color:var(--white);transform:translateZ(65px)}
+[data-active=digital] .s5{left:222px;top:134px;width:100px;height:172px;border-radius:22px;background-color:#2A2260;border-color:var(--rose);transform:translateZ(85px)}
+
+.price-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:64px;align-items:start}
+.price-table{width:100%;border-collapse:collapse}
+.price-table th{padding:0 0 12px;text-align:left;color:var(--quiet);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.price-table td{padding:var(--s3) 12px var(--s3) 0;border-top:1px solid var(--line);font-size:15px;font-weight:600;line-height:1.4;transition:border-color var(--ui),background-color var(--ui),text-indent var(--ui),padding var(--ui)}
+.price-table tr>:last-child{text-align:right;padding-right:12px}
+.price-table td:last-child{color:var(--rose);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(hover:hover){.price-table tbody tr:hover td{border-top-color:var(--carmine);background-color:rgba(154,42,160,.13)}.price-table tbody tr:hover td:first-child{text-indent:4px}.price-table tbody tr:hover td:last-child{padding-right:16px}}
+.price-table tr>:first-child{padding-left:12px}
+.price-aside{position:sticky;top:calc(var(--header) + 32px);padding-top:var(--s3);border-top:2px solid;border-image:var(--grad) 1}
+.price-aside h3{font-size:20px;line-height:1.35;letter-spacing:-.03em}
+.price-aside p{margin:var(--s1) 0 var(--s3);color:var(--muted);font-size:13px}
+
+.order-panel{position:relative;overflow:hidden;isolation:isolate;padding:clamp(24px,6vw,72px);border-radius:28px}
+.order-panel::before{content:"";position:absolute;z-index:-1;translate:var(--drift,0px) 0;width:640px;height:640px;right:-250px;top:-340px;border-radius:50%;background:radial-gradient(closest-side,rgba(199,36,177,.5),rgba(154,42,160,.34) 42%,rgba(91,42,134,.24) 66%,transparent)}
+.order-panel>p{max-width:540px;margin:var(--s3) 0 32px;color:var(--muted);font-size:15px}
+.contact-row{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.copy-button{min-height:48px;min-width:218px;padding:0 20px;border:1px solid rgba(243,238,255,.2);border-radius:999px;background:transparent;color:var(--text);font-size:13px;font-weight:700;transition:background-color var(--ui),border-color var(--ui)}
+.copy-button:hover{border-color:var(--carmine)}
+.copy-button.is-copied{border-color:var(--rose);background:rgba(199,36,177,.28)}
+.contact-handle{margin-top:var(--s3);color:var(--muted);font-size:13px}
+.copy-status{color:var(--rose);font-size:13px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.payment{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding-top:var(--s3);border-top:1px solid var(--line)}
+.payment dt{color:var(--quiet);font-size:12px}
+.payment dd{margin:var(--s1) 0 0;font-size:22px;font-weight:800;letter-spacing:-.03em}
+.payment dl{margin:0;display:grid;gap:var(--s3)}
+.payment p{color:var(--muted);font-size:14px}
+.payment .button{margin-top:var(--s3)}
+
+footer{margin-top:var(--section);padding:var(--s3) 0;border-top:1px solid var(--line)}
+.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px var(--s3)}
+.footer-inner p{color:var(--quiet);font-size:12px}
+.footer-link{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);font-size:13px;font-weight:700;transition:color var(--ui)}
+.footer-link:hover{color:var(--rose)}
+
+.arrow{display:inline-block;transition:transform var(--ui) var(--ease)}
+:is(.button,.footer-link):is(:hover,:focus-visible) .arrow{transform:translate(2px,-2px)}
+:is(.button,.footer-link):is(:hover,:focus-visible) .arrow-down{transform:translateY(3px)}
+.motion .reveal,.motion .stagger{opacity:0;translate:0 18px;transition:transform var(--ui) var(--ease),box-shadow var(--ui),opacity .28s ease var(--delay,0ms),translate .28s var(--ease) var(--delay,0ms)}
+.motion .reveal.is-visible,.motion .stagger.is-visible{opacity:1;translate:0 0}
+.motion tr.stagger{translate:none}
+.motion tr.stagger td{translate:0 12px;transition:translate .28s var(--ease) var(--delay,0ms),background-color var(--ui),border-color var(--ui),text-indent var(--ui),padding var(--ui)}
+.motion tr.stagger.is-visible td{translate:0 0}
+@media(min-width:951px) and (max-height:820px){
+  .mode-pin h2{font-size:38px}.mode-pin .mode-grid{margin-top:12px}.mode-pin .mode-description{margin-top:12px;font-size:14px}
+  .mode-pin .mode-word{margin-top:8px;font-size:52px}.mode-pin .mode-count{margin-top:12px}.mode-pin .viz{height:330px}.mode-pin .viz-object{scale:.85}
+}
+.motion .mask .line>span{transform:translateY(135%);transition:transform .3s var(--ease)}
+.motion .mask .line:nth-of-type(2)>span{transition-delay:70ms}
+.motion .mask .line:nth-of-type(3)>span{transition-delay:140ms}
+.motion .mask.is-visible .line>span{transform:none}
+.motion .mask.is-resetting .line>span{transform:translateY(135%);transition:none}
+.splash{display:none}
+.has-splash .splash{position:fixed;inset:0;z-index:100;width:100%;display:grid;place-items:center;padding:24px;border:0;color:var(--white);perspective:900px;background:radial-gradient(circle at 50% 50%,rgba(199,36,177,.55),rgba(91,42,134,.4) 26%,transparent 58%),var(--bg);transition:opacity .3s ease,visibility .3s}
+.splash-plate{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;width:min(420px,100%);padding:40px 24px;border-radius:30px;transform-style:preserve-3d;box-shadow:inset 0 1px 0 rgba(240,232,255,.35),0 14px 0 -6px rgba(91,42,134,.75),0 40px 90px rgba(0,0,0,.55),0 0 70px rgba(199,36,177,.45);transform:rotateX(7deg) rotateY(-9deg);animation:splash-in .3s var(--ease) backwards;transition:transform .3s var(--ease)}
+.splash-plate .brand-logo{width:64px;height:64px;border-radius:18px;transform:translateZ(46px)}
+.splash-plate strong{font-size:clamp(30px,8vw,44px);line-height:1.15;letter-spacing:-.045em;transform:translateZ(34px)}
+.splash-plate small{color:var(--muted);font-size:13px;transform:translateZ(18px)}
+@keyframes splash-in{from{opacity:0;transform:translate3d(0,40px,-220px) rotateX(34deg) rotateY(-18deg)}to{opacity:1;transform:rotateX(7deg) rotateY(-9deg)}}
+.has-splash .splash.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+.splash.is-leaving .splash-plate{transform:translate3d(0,-30px,120px) rotateX(-12deg)}
+@media(max-width:950px){
+  .nav{gap:14px}.header-cta{display:none}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:16px}
+  h1{font-size:clamp(36px,5.4vw,50px)}
+  .stage{height:500px}.object-phone{width:224px;height:462px;right:0}.card{left:0}
+  .mode-button{padding:8px 12px;font-size:12px}.viz{height:360px}.viz-object{scale:.85}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .price-layout{grid-template-columns:minmax(0,1fr) 220px;gap:32px}
+}
+@media(max-width:700px){
+  :root{--header:68px}
+  .nav{display:none}.menu-toggle{display:inline-flex}
+  .mobile-nav{display:flex;flex-direction:column;position:absolute;top:calc(100% + 8px);left:12px;right:12px;max-height:calc(100dvh - var(--header) - 20px);overflow:auto;padding:var(--s1) 20px;border-radius:20px;background-color:rgba(19,15,64,.86)}
+  .mobile-nav[hidden]{display:none}
+  .mobile-nav a{padding:14px 0;font-size:15px;font-weight:700;border-bottom:1px solid var(--line)}
+  .mobile-nav a:last-child{border:0}
+  .mobile-nav a:active{color:var(--rose)}
+  .hero{min-height:0;padding-top:48px}
+  .hero-grid{grid-template-columns:1fr;gap:var(--s3)}
+  h1{font-size:clamp(40px,11.4vw,68px)}
+  .hero-copy{font-size:15px}.hero-meta{margin-top:32px}
+  .stage{width:100%;max-width:440px;height:500px;margin-inline:auto;perspective:900px}
+  .card{padding:10px;width:52%;height:58%}.card-row{font-size:7px}
+  .object-phone{--z:35px;width:232px;height:470px;right:3%;top:2%}.plate-wine{--z:-80px}
+  .mode-grid{grid-template-columns:minmax(0,1fr)}
+  .viz{height:330px}.viz-object{scale:.8}
+  .section-head{display:block}.section-note{margin-top:12px}
+  .works-row{flex-direction:column;align-items:flex-start}
+  .mode-switch{display:grid;width:100%;border-radius:22px}
+  .price-layout{grid-template-columns:1fr;gap:48px}.price-aside{position:static}
+  .payment{grid-template-columns:1fr;gap:32px}
+}
+@media(max-width:560px){
+  .service-grid{grid-template-columns:1fr}
+  .service{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:12px;padding:var(--s3) 8px}
+  .service-top{grid-row:span 2;flex-direction:column-reverse;justify-content:flex-end;align-items:flex-start;gap:var(--s1)}
+  .service h3{margin:0 0 var(--s1)}.service .from{grid-column:2;padding-top:var(--s1)}
+  .hero-cta .button,.contact-row>*,.works-row .button{width:100%}
+}
+@media(max-width:360px){.brand{font-size:10px;letter-spacing:.1em}.hero-meta{gap:var(--s3)}.price-table td{font-size:13px}.object-phone{width:218px;right:0}.card .card-row{display:none}.viz-object{scale:.7}}
+@media(prefers-reduced-motion:reduce){
+  .has-splash .splash{display:none}
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .marquee-track{width:auto}.marquee-group{flex-wrap:wrap;justify-content:center;padding-right:24px}.marquee-group+.marquee-group,.marquee-group .copy,.pause-button,.progress{display:none}
+  .button:hover{transform:none}
+  .ambient i,.stage-glow{will-change:auto}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass,.mobile-nav{background-color:var(--surface)}.site-header::before{background:var(--bg-2)}}
+  
+/* language switcher */
+.lang{display:inline-flex;flex:0 0 auto;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px}
+.lang button{min-width:38px;min-height:32px;padding:0 8px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.06em;transition:background-color var(--ui),border-color var(--ui),color var(--ui)}
+.lang button:hover{color:var(--text)}
+.lang button[aria-pressed="true"]{color:var(--text);background:rgba(154,42,160,.34);border-color:var(--carmine)}
+.nav a{white-space:nowrap}
+.marquee.is-off .marquee-track{animation-play-state:paused}
+.mobile-nav a:last-of-type{border:0}
+@media(max-width:950px){.header-inner{gap:14px}.nav{gap:12px}}
+@media(max-width:700px){.header-lang{display:none}.mobile-nav .lang{margin:12px 0 8px;align-self:flex-start}.mobile-nav .lang button{min-width:52px;min-height:44px}}
+
+/* Tokyo Night: flowing glows and accents (translate/scale/background-position only) */
+@keyframes drift-a{to{translate:-7vw 9vh;scale:1.14}}
+@keyframes drift-b{to{translate:9vw -7vh;scale:.9}}
+@keyframes drift-c{to{translate:-5vw -10vh;scale:1.2}}
+.ambient i:nth-child(1){animation:drift-a 26s ease-in-out infinite alternate}
+.ambient i:nth-child(2){animation:drift-b 32s ease-in-out infinite alternate}
+.ambient i:nth-child(3){top:18vh;left:22vw;width:70vmax;height:70vmax;background:radial-gradient(closest-side,rgba(91,42,134,.34),rgba(199,36,177,.1) 55%,transparent);animation:drift-c 38s ease-in-out infinite alternate}
+h1 .accent{background:linear-gradient(90deg,#FF7EE3,#C724B1 35%,#8E4CC9 62%,#FF7EE3);background-size:240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:accent-flow 9s linear infinite}
+h2 .accent{background:linear-gradient(90deg,#FF7EE3,#C724B1);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes accent-flow{to{background-position:240% 0}}
+.progress{background:linear-gradient(90deg,#FF7EE3,#C724B1 50%,#5B2A86)}
+.is-paused .ambient i,.is-paused h1 .accent{animation-play-state:paused}
+::selection{background:rgba(199,36,177,.45)}
+@media(prefers-reduced-motion:reduce){h1 .accent{background-size:100% 100%}}
+</style>
+</head>
+<body>
+  <button class="splash" id="splash" type="button" aria-label="Huracan Shop. Открыть сайт">
+    <span class="splash-plate glass"><span class="brand-logo" aria-hidden="true"></span><strong>Huracan Shop</strong><small><span data-i="splash1">HURACAN DESIGN · дизайн и motion</span></small><small><span data-i="splash2">Нажмите, чтобы открыть</span></small></span>
+  </button>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="HURACAN DESIGN — на главную"><span class="brand-logo" aria-hidden="true"></span><span>HURACAN <em>DESIGN</em></span></a>
+      <nav class="nav" aria-label="Основная навигация"><a href="#works"><span data-i="nWorks">Работы</span></a><a href="#services"><span data-i="nServices">Услуги</span></a><a href="#prices"><span data-i="nPrices">Цены</span></a><a href="#order"><span data-i="nOrder">Заказать</span></a><a href="#details"><span data-i="nPay">Оплата</span></a></nav>
+      <div class="lang header-lang" role="group" aria-label="Язык"><button type="button" data-lang="uk" lang="uk" aria-pressed="false">УКР</button><button type="button" data-lang="ru" lang="ru" aria-pressed="true">РУС</button><button type="button" data-lang="en" lang="en" aria-pressed="false">ENG</button></div>
+      <a class="button button-primary header-cta" href="#order"><span data-i="cta">Обсудить проект</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-controls="mobileNav" aria-expanded="false">
+        <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <i class="progress" id="progress" aria-hidden="true"></i>
+    <nav class="mobile-nav glass" id="mobileNav" aria-label="Мобильная навигация" hidden><a href="#works"><span data-i="nWorks">Работы</span></a><a href="#services"><span data-i="nServices">Услуги</span></a><a href="#prices"><span data-i="nPrices">Цены</span></a><a href="#order"><span data-i="nOrder">Заказать</span></a><a href="#details"><span data-i="nPay">Оплата</span></a><div class="lang" role="group" aria-label="Язык"><button type="button" data-lang="uk" lang="uk" aria-pressed="false">УКР</button><button type="button" data-lang="ru" lang="ru" aria-pressed="true">РУС</button><button type="button" data-lang="en" lang="en" aria-pressed="false">ENG</button></div></nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-grid">
+        <div class="reveal">
+          <div class="eyebrow"><span data-i="eyebrow">Графический и motion-дизайнер</span></div>
+          <h1 class="mask"><span class="line"><span><span data-i="h1a">Визуал с</span></span></span><span class="line"><span class="accent"><span data-i="h1b">характером.</span></span></span><span class="line"><span><span data-i="h1c">Дизайн по делу.</span></span></span></h1>
+          <p class="hero-copy"><span data-i="heroCopy">Графика, анимация и сайты под вашу задачу: от одного знака до цельной визуальной системы.</span></p>
+          <div class="hero-cta">
+            <a class="button button-primary" href="#order"><span data-i="cta">Обсудить проект</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#prices"><span data-i="btnPrices">Смотреть цены</span> <span class="arrow arrow-down" aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><strong><span data-count="8">8</span></strong><span data-i="metaDirs">направлений услуг</span></div>
+            <div><strong class="price"><span data-i="from">от</span> <span data-count="250">250</span> <span data-i="uah">грн</span></strong><span data-i="metaStart">стартовая цена</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="stage" id="heroStage" data-active="graphic">
+            <div class="stage-glow" aria-hidden="true"></div>
+            <div class="scene" id="scene">
+              <i class="layer plate-wine" data-depth=".5" aria-hidden="true"></i>
+              <i class="layer plate-carmine" data-depth=".8" aria-hidden="true"></i>
+              <i class="layer orbit orbit-back" data-depth=".4" aria-hidden="true"></i>
+              <i class="layer orbit orbit-mid" data-depth="1" aria-hidden="true"></i>
+              <i class="layer orbit orbit-front" data-depth="1.6" aria-hidden="true"></i>
+              <div class="layer card" data-depth="1.3" aria-hidden="true">
+                <div class="card-row"><span>HURACAN</span><span id="cardIndex">01/03</span></div>
+                <div class="art"><b>H.</b></div>
+                <div class="card-row"><span id="cardLabel">GRAPHIC</span><span>↗</span></div>
+              </div>
+              <div class="layer object-phone" data-depth=".6">
+                <div class="phone-screen" aria-hidden="true">
+                  <i class="phone-island"></i>
+                  <div class="chat-head"><span class="brand-logo"></span><div><strong>HURACAN DESIGN</strong><small>@iamswagking</small><small id="chatStatus">в сети</small></div></div>
+                  <div class="chat-feed" id="chatFeed">
+                    <div class="msg msg-client" data-ih="m1">Привет! Нужен логотип и обложка, от скольки старт?</div>
+                    <div class="msg msg-studio" data-ih="m2">Привет! Логотип <b>от 700 грн</b>, обложка/шапка <b>от 450 грн</b>. Скинь задачу и референсы — соберём.</div>
+                    <div class="msg msg-client" data-ih="m3">Ок, сейчас скину детали.</div>
+                    <div class="msg msg-studio" data-ih="m4">Жду задачу. Оплата Monobank / PrivatBank после согласования.</div>
+                    <div class="msg msg-studio typing" id="typing" hidden><span data-i="typingW">печатает</span><i></i><i></i><i></i></div>
+                  </div>
+                  <div class="chat-input"><span><span data-i="chatPh">Сообщение</span></span><i id="sendButton">↑</i></div>
+                </div>
+                <p class="sr-only" data-ih="srChat">Пример диалога в Telegram. Заказчик: «Привет! Нужен логотип и обложка, от скольки старт?» HURACAN DESIGN: «Привет! Логотип от 700 грн, обложка или шапка от 450 грн. Скинь задачу и референсы — соберём». Заказчик: «Ок, сейчас скину детали». HURACAN DESIGN: «Жду задачу. Оплата Monobank или PrivatBank после согласования».</p>
+              </div>
+            </div>
+          </div>
+          <div class="stage-bar"><span><span data-i="stageCap">Пример диалога в Telegram</span></span><button class="pause-button" id="pauseMotion" type="button" aria-pressed="false">Пауза анимации</button></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee">
+      <div class="marquee-track"><ul class="marquee-group" lang="en"><li>HURACAN DESIGN</li><li>LOGOTYPES</li><li>MOTION &amp; 3D</li><li>SOCIALS</li><li>WEBSITES</li><li>FROM 250 UAH</li><li class="copy" aria-hidden="true">HURACAN DESIGN</li><li class="copy" aria-hidden="true">LOGOTYPES</li><li class="copy" aria-hidden="true">MOTION &amp; 3D</li><li class="copy" aria-hidden="true">SOCIALS</li><li class="copy" aria-hidden="true">WEBSITES</li><li class="copy" aria-hidden="true">FROM 250 UAH</li><li class="copy" aria-hidden="true">HURACAN DESIGN</li><li class="copy" aria-hidden="true">LOGOTYPES</li><li class="copy" aria-hidden="true">MOTION &amp; 3D</li><li class="copy" aria-hidden="true">SOCIALS</li><li class="copy" aria-hidden="true">WEBSITES</li><li class="copy" aria-hidden="true">FROM 250 UAH</li></ul><ul class="marquee-group" lang="en" aria-hidden="true"><li class="copy" aria-hidden="true">HURACAN DESIGN</li><li class="copy" aria-hidden="true">LOGOTYPES</li><li class="copy" aria-hidden="true">MOTION &amp; 3D</li><li class="copy" aria-hidden="true">SOCIALS</li><li class="copy" aria-hidden="true">WEBSITES</li><li class="copy" aria-hidden="true">FROM 250 UAH</li><li class="copy" aria-hidden="true">HURACAN DESIGN</li><li class="copy" aria-hidden="true">LOGOTYPES</li><li class="copy" aria-hidden="true">MOTION &amp; 3D</li><li class="copy" aria-hidden="true">SOCIALS</li><li class="copy" aria-hidden="true">WEBSITES</li><li class="copy" aria-hidden="true">FROM 250 UAH</li><li class="copy" aria-hidden="true">HURACAN DESIGN</li><li class="copy" aria-hidden="true">LOGOTYPES</li><li class="copy" aria-hidden="true">MOTION &amp; 3D</li><li class="copy" aria-hidden="true">SOCIALS</li><li class="copy" aria-hidden="true">WEBSITES</li><li class="copy" aria-hidden="true">FROM 250 UAH</li></ul></div>
+    </div>
+
+    <section class="section wrap" id="works">
+      <div class="section-head reveal"><div><div class="eyebrow"><span data-i="wEyebrow">Портфолио по запросу</span></div><h2 class="mask"><span class="line"><span><span data-i="wH1">Примеры</span></span></span><span class="line"><span class="accent"><span data-i="wH2">работ.</span></span></span></h2></div></div>
+      <div class="works-row reveal">
+        <p><span data-i="wPara">Отправляю примеры лично, под вашу нишу и формат. Напишите, что нужно сделать.</span></p>
+        <a class="button button-secondary" href="https://t.me/iamswagking" target="_blank" rel="noopener noreferrer"><span data-i="wBtn">Запросить в Telegram</span> <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section wrap" id="services">
+      <div class="section-head reveal">
+        <div><div class="eyebrow"><span data-i="sEyebrow">8 направлений</span></div><h2 class="mask"><span class="line"><span><span data-i="sH1">Услуги</span></span></span><span class="line"><span class="accent"><span data-i="sH2">дизайна.</span></span></span></h2></div>
+        <p class="section-note"><span data-i="sNote">Можно заказать один формат или собрать несколько в пакет.</span></p>
+      </div>
+      <div class="service-grid">
+        <article class="service stagger"><div class="service-top"><span>01</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8m0-12.8L5.6 18.4"/></svg></div><h3><span data-i="s1t">Логотипы</span></h3><p><span data-i="s1d">Нарисую знак и базовую визуальную основу для разных носителей.</span></p><strong class="from" data-p="700">от 700 грн</strong></article>
+        <article class="service stagger"><div class="service-top"><span>02</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5v14l16-7L4 5Z"/><path d="M8 8v8"/></svg></div><h3><span data-i="s2t">Моушн-логотипы</span></h3><p><span data-i="s2d">Анимирую ваш логотип: заставка, интро или короткая фирменная сцена.</span></p><strong class="from" data-p="800">от 800 грн</strong></article>
+        <article class="service stagger"><div class="service-top"><span>03</span><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/></svg></div><h3><span data-i="s3t">Моушн-дизайн</span></h3><p><span data-i="s3d">Анимирую графику для рекламы и постов, чтобы показать идею в движении.</span></p><strong class="from"><span data-i="fTask">Цена по задаче</span></strong></article>
+        <article class="service stagger"><div class="service-top"><span>04</span><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="12" cy="10" r="2.5"/><path d="M7 18c1.1-2.1 2.8-3.1 5-3.1s3.9 1 5 3.1"/></svg></div><h3><span data-i="s4t">Аватарки и обложки</span></h3><p><span data-i="s4d">Оформлю профиль, видео или канал: аватар, превью, шапка, постер.</span></p><strong class="from" data-p="300">от 300 грн</strong></article>
+        <article class="service stagger"><div class="service-top"><span>05</span><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M8 8h8M8 12h5M8 16h8"/></svg></div><h3><span data-i="s5t">Оформление соцсетей</span></h3><p><span data-i="s5d">Соберу аватар, обложки и графику постов в одном стиле.</span></p><strong class="from" data-p="600">от 600 грн</strong></article>
+        <article class="service stagger"><div class="service-top"><span>06</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="m4 15 5-5 3 3 3-4 5 6"/></svg></div><h3><span data-i="s6t">Карточки товара и рекламные баннеры</span></h3><p><span data-i="s6d">Покажу товар и его главные преимущества в одном макете.</span></p><strong class="from" data-p="250">от 250 грн</strong></article>
+        <article class="service stagger"><div class="service-top"><span>07</span><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg></div><h3><span data-i="s7t">Создание сайтов</span></h3><p><span data-i="s7d">Сделаю визитку, лендинг или многостраничный сайт под телефон и компьютер.</span></p><strong class="from" data-p="1 200">от 1 200 грн</strong></article>
+        <article class="service stagger"><div class="service-top"><span>08</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></div><h3><span data-i="s8t">Индивидуальные задачи и пакеты</span></h3><p><span data-i="s8d">Объединю несколько услуг в один заказ с согласованным составом работ.</span></p><strong class="from"><span data-i="fCustom">Индивидуально</span></strong></article>
+      </div>
+    </section>
+
+    <section class="mode-track" id="focus" aria-labelledby="modeTitle">
+      <div class="mode-pin wrap">
+        <div class="eyebrow"><span data-i="mEyebrow">Направления</span></div>
+        <h2 class="mask" id="modeTitle"><span class="line"><span><span data-i="mH1">Три фокуса.</span></span></span><span class="line"><span class="accent"><span data-i="mH2">Одна система.</span></span></span></h2>
+        <div class="mode-grid" id="modeGrid" data-active="graphic">
+          <div>
+            <div class="mode-switch glass" role="group" aria-label="Выбрать направление">
+              <button class="mode-button" type="button" data-mode="graphic" aria-pressed="true">Графика и лого</button>
+              <button class="mode-button" type="button" data-mode="motion" aria-pressed="false">Motion и 3D</button>
+              <button class="mode-button" type="button" data-mode="digital" aria-pressed="false">Сайты и соцсети</button>
+            </div>
+            <p class="mode-description" id="modeDescription" aria-live="polite">Подбираю форму, шрифт и цвет, чтобы знак узнавался на аватарке и обложке.</p>
+            <div class="mode-word mask" id="modeWord"><span class="line"><span><span id="wordFirst">FORM</span><span class="dot">.</span></span></span><span class="line"><span><span id="wordSecond">FIRST</span>.</span></span></div>
+            <div class="mode-count" id="modeCount">01 — GRAPHIC DESIGN</div>
+          </div>
+          <div class="viz" aria-hidden="true"><div class="viz-object" id="vizObject"><i class="viz-ring"></i><i class="viz-ring"></i><i class="s s1"></i><i class="s s2"></i><i class="s s3"></i><i class="s s4"></i><i class="s s5"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="prices">
+      <div class="section-head reveal">
+        <div><div class="eyebrow"><span data-i="pEyebrow">Прайс в гривнах</span></div><h2 class="mask"><span class="line"><span><span data-i="pH1">Стоимость</span></span></span><span class="line"><span class="accent"><span data-i="pH2">работ.</span></span></span></h2></div>
+        <p class="section-note"><span data-i="pNote">Цены стартовые. Итог зависит от объёма, сложности и материалов, его согласуем до начала работы.</span></p>
+      </div>
+      <div class="price-layout">
+        <table class="price-table">
+          <thead><tr><th scope="col"><span data-i="thService">Услуга</span></th><th scope="col"><span data-i="thPrice">Стоимость</span></th></tr></thead>
+          <tbody>
+            <tr class="stagger"><td><span data-i="r1">Карточка товара</span></td><td data-p="250">от 250 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r2">Аватарка</span></td><td data-p="300">от 300 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r3">Превью для видео</span></td><td data-p="350">от 350 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r4">Шапка / баннер</span></td><td data-p="450">от 450 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r5">Постер / обложка</span></td><td data-p="450">от 450 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r6">Рекламный баннер</span></td><td data-p="450">от 450 грн</td></tr>
+            <tr class="stagger"><td><span data-i="s5t">Оформление соцсетей</span></td><td data-p="600">от 600 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r8">Логотип</span></td><td data-p="700">от 700 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r9">Лого-анимация</span></td><td data-p="800">от 800 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r10">Сайт-визитка</span></td><td data-p="1 200">от 1 200 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r11">Лендинг под ключ</span></td><td data-p="2 500">от 2 500 грн</td></tr>
+            <tr class="stagger"><td><span data-i="r12">Многостраничный сайт</span></td><td data-p="3 500">от 3 500 грн</td></tr>
+          </tbody>
+        </table>
+        <aside class="price-aside reveal">
+          <h3><span data-i="aH">Сложный или масштабный проект?</span></h3>
+          <p><span data-i="aP">Цена обсуждается индивидуально.</span></p>
+          <a class="button button-secondary" href="#order"><span data-i="aBtn">Обсудить условия</span> <span class="arrow arrow-down" aria-hidden="true">↓</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section wrap" id="order">
+      <div class="order-panel glass reveal">
+        <div class="eyebrow"><span data-i="oEyebrow">Заказ</span></div>
+        <h2 class="mask"><span class="line"><span><span data-i="oH1">Есть задача?</span></span></span><span class="line"><span class="accent"><span data-i="oH2">Обсудим.</span></span></span></h2>
+        <p><span data-i="oP">Напишите, какой нужен результат, где будет использоваться дизайн и какие материалы уже есть. Объём, сроки и стоимость согласуем до старта.</span></p>
+        <div class="contact-row">
+          <a class="button button-primary" href="https://t.me/iamswagking" target="_blank" rel="noopener noreferrer"><span data-i="oBtn">Написать в Telegram</span> <span class="arrow" aria-hidden="true">↗</span></a>
+          <button class="copy-button" id="copyContact" type="button">Скопировать контакт</button>
+        </div>
+        <div class="contact-handle">Telegram: @iamswagking</div>
+        <div class="copy-status sr-only" id="copyStatus" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="details">
+      <div class="section-head reveal"><div><div class="eyebrow"><span data-i="dEyebrow">Реквизиты</span></div><h2 class="mask"><span class="line"><span><span data-i="dH1">Оплата</span></span></span><span class="line"><span class="accent"><span data-i="dH2">заказа.</span></span></span></h2></div></div>
+      <div class="payment">
+        <dl class="stagger">
+          <div><dt><span data-i="dBanks">Банки</span></dt><dd>Monobank · PrivatBank</dd></div>
+          <div><dt><span data-i="dRecipient">Получатель</span></dt><dd><span data-i="dName">Парфьонов Ярослав</span></dd></div>
+        </dl>
+        <div class="stagger">
+          <p><span data-i="dP">Реквизиты отправляю в личном сообщении после согласования задачи и стоимости. Номера карт на сайте не размещаются.</span></p>
+          <a class="button button-secondary" href="https://t.me/iamswagking" target="_blank" rel="noopener noreferrer"><span data-i="dBtn">Получить реквизиты</span> <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home" aria-label="HURACAN DESIGN — наверх"><span class="brand-logo" aria-hidden="true"></span><span>HURACAN <em>DESIGN</em></span></a>
+      <p>© <span id="year">2026</span> HURACAN DESIGN</p>
+      <a class="footer-link" href="https://t.me/iamswagking" target="_blank" rel="noopener noreferrer">@iamswagking&nbsp;<span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+
+  <script>
+  const I18N = {
+ "ru": {
+  "t": {
+   "nWorks": "Работы",
+   "nServices": "Услуги",
+   "nPrices": "Цены",
+   "nOrder": "Заказать",
+   "nPay": "Оплата",
+   "cta": "Обсудить проект",
+   "splash1": "HURACAN DESIGN · дизайн и motion",
+   "splash2": "Нажмите, чтобы открыть",
+   "eyebrow": "Графический и motion-дизайнер",
+   "h1a": "Визуал с",
+   "h1b": "характером.",
+   "h1c": "Дизайн по делу.",
+   "heroCopy": "Графика, анимация и сайты под вашу задачу: от одного знака до цельной визуальной системы.",
+   "btnPrices": "Смотреть цены",
+   "metaDirs": "направлений услуг",
+   "metaStart": "стартовая цена",
+   "from": "от",
+   "uah": "грн",
+   "stageCap": "Пример диалога в Telegram",
+   "typingW": "печатает",
+   "chatPh": "Сообщение",
+   "wEyebrow": "Портфолио по запросу",
+   "wH1": "Примеры",
+   "wH2": "работ.",
+   "wPara": "Отправляю примеры лично, под вашу нишу и формат. Напишите, что нужно сделать.",
+   "wBtn": "Запросить в Telegram",
+   "sEyebrow": "8 направлений",
+   "sH1": "Услуги",
+   "sH2": "дизайна.",
+   "sNote": "Можно заказать один формат или собрать несколько в пакет.",
+   "s1t": "Логотипы",
+   "s1d": "Нарисую знак и базовую визуальную основу для разных носителей.",
+   "s2t": "Моушн-логотипы",
+   "s2d": "Анимирую ваш логотип: заставка, интро или короткая фирменная сцена.",
+   "s3t": "Моушн-дизайн",
+   "s3d": "Анимирую графику для рекламы и постов, чтобы показать идею в движении.",
+   "s4t": "Аватарки и обложки",
+   "s4d": "Оформлю профиль, видео или канал: аватар, превью, шапка, постер.",
+   "s5t": "Оформление соцсетей",
+   "s5d": "Соберу аватар, обложки и графику постов в одном стиле.",
+   "s6t": "Карточки товара и рекламные баннеры",
+   "s6d": "Покажу товар и его главные преимущества в одном макете.",
+   "s7t": "Создание сайтов",
+   "s7d": "Сделаю визитку, лендинг или многостраничный сайт под телефон и компьютер.",
+   "s8t": "Индивидуальные задачи и пакеты",
+   "s8d": "Объединю несколько услуг в один заказ с согласованным составом работ.",
+   "fTask": "Цена по задаче",
+   "fCustom": "Индивидуально",
+   "mEyebrow": "Направления",
+   "mH1": "Три фокуса.",
+   "mH2": "Одна система.",
+   "pEyebrow": "Прайс в гривнах",
+   "pH1": "Стоимость",
+   "pH2": "работ.",
+   "pNote": "Цены стартовые. Итог зависит от объёма, сложности и материалов, его согласуем до начала работы.",
+   "thService": "Услуга",
+   "thPrice": "Стоимость",
+   "r1": "Карточка товара",
+   "r2": "Аватарка",
+   "r3": "Превью для видео",
+   "r4": "Шапка / баннер",
+   "r5": "Постер / обложка",
+   "r6": "Рекламный баннер",
+   "r8": "Логотип",
+   "r9": "Лого-анимация",
+   "r10": "Сайт-визитка",
+   "r11": "Лендинг под ключ",
+   "r12": "Многостраничный сайт",
+   "aH": "Сложный или масштабный проект?",
+   "aP": "Цена обсуждается индивидуально.",
+   "aBtn": "Обсудить условия",
+   "oEyebrow": "Заказ",
+   "oH1": "Есть задача?",
+   "oH2": "Обсудим.",
+   "oP": "Напишите, какой нужен результат, где будет использоваться дизайн и какие материалы уже есть. Объём, сроки и стоимость согласуем до старта.",
+   "oBtn": "Написать в Telegram",
+   "dEyebrow": "Реквизиты",
+   "dH1": "Оплата",
+   "dH2": "заказа.",
+   "dBanks": "Банки",
+   "dRecipient": "Получатель",
+   "dName": "Парфьонов Ярослав",
+   "dP": "Реквизиты отправляю в личном сообщении после согласования задачи и стоимости. Номера карт на сайте не размещаются.",
+   "dBtn": "Получить реквизиты"
+  },
+  "h": {
+   "m1": "Привет! Нужен логотип и обложка, от скольки старт?",
+   "m2": "Привет! Логотип <b>от 700 грн</b>, обложка/шапка <b>от 450 грн</b>. Скинь задачу и референсы — соберём.",
+   "m3": "Ок, сейчас скину детали.",
+   "m4": "Жду задачу. Оплата Monobank / PrivatBank после согласования.",
+   "srChat": "Пример диалога в Telegram. Заказчик: «Привет! Нужен логотип и обложка, от скольки старт?» HURACAN DESIGN: «Привет! Логотип от 700 грн, обложка или шапка от 450 грн. Скинь задачу и референсы — соберём». Заказчик: «Ок, сейчас скину детали». HURACAN DESIGN: «Жду задачу. Оплата Monobank или PrivatBank после согласования»."
+  },
+  "s": {
+   "docTitle": "HURACAN DESIGN — графика, motion, digital",
+   "docDesc": "HURACAN DESIGN — независимый графический и motion-дизайнер. Логотипы, motion, графика и сайты. Заказ в Telegram.",
+   "price": "от {n} грн",
+   "pause": "Пауза анимации",
+   "resume": "Продолжить анимацию",
+   "copy": "Скопировать контакт",
+   "copied": "Скопировано ✓",
+   "copyRetry": "Скопировать ещё раз",
+   "copyFail": "Не удалось скопировать. Скопируйте вручную: @iamswagking",
+   "typingS": "печатает...",
+   "online": "в сети"
+  },
+  "a": {
+   "splash": "Huracan Shop. Открыть сайт",
+   "brandHome": "HURACAN DESIGN — на главную",
+   "brandTop": "HURACAN DESIGN — наверх",
+   "nav": "Основная навигация",
+   "mobNav": "Мобильная навигация",
+   "modeGroup": "Выбрать направление",
+   "lang": "Язык",
+   "menuOpen": "Открыть меню",
+   "menuClose": "Закрыть меню"
+  },
+  "modes": {
+   "graphic": {
+    "title": "Графика и лого",
+    "text": "Подбираю форму, шрифт и цвет, чтобы знак узнавался на аватарке и обложке."
+   },
+   "motion": {
+    "title": "Motion и 3D",
+    "text": "Задаю ритм и траекторию: логотип или макет превращается в короткую сцену."
+   },
+   "digital": {
+    "title": "Сайты и соцсети",
+    "text": "Выстраиваю экран так, чтобы предложение, цена и кнопка находились сразу."
+   }
+  }
+ },
+ "uk": {
+  "t": {
+   "nWorks": "Роботи",
+   "nServices": "Послуги",
+   "nPrices": "Ціни",
+   "nOrder": "Замовити",
+   "nPay": "Оплата",
+   "cta": "Обговорити проєкт",
+   "splash1": "HURACAN DESIGN · дизайн і motion",
+   "splash2": "Натисніть, щоб відкрити",
+   "eyebrow": "Графічний та motion-дизайнер",
+   "h1a": "Візуал із",
+   "h1b": "характером.",
+   "h1c": "Дизайн по суті.",
+   "heroCopy": "Графіка, анімація та сайти під ваше завдання: від одного знака до цілісної візуальної системи.",
+   "btnPrices": "Дивитися ціни",
+   "metaDirs": "напрямків послуг",
+   "metaStart": "стартова ціна",
+   "from": "від",
+   "uah": "грн",
+   "stageCap": "Приклад діалогу в Telegram",
+   "typingW": "друкує",
+   "chatPh": "Повідомлення",
+   "wEyebrow": "Портфоліо за запитом",
+   "wH1": "Приклади",
+   "wH2": "робіт.",
+   "wPara": "Надсилаю приклади особисто, під вашу нішу та формат. Напишіть, що потрібно зробити.",
+   "wBtn": "Запросити в Telegram",
+   "sEyebrow": "8 напрямків",
+   "sH1": "Послуги",
+   "sH2": "дизайну.",
+   "sNote": "Можна замовити один формат або зібрати кілька в пакет.",
+   "s1t": "Логотипи",
+   "s1d": "Намалюю знак і базову візуальну основу для різних носіїв.",
+   "s2t": "Моушн-логотипи",
+   "s2d": "Анімую ваш логотип: заставка, інтро або коротка фірмова сцена.",
+   "s3t": "Моушн-дизайн",
+   "s3d": "Анімую графіку для реклами та постів, щоб показати ідею в русі.",
+   "s4t": "Аватарки та обкладинки",
+   "s4d": "Оформлю профіль, відео чи канал: аватар, прев’ю, шапка, постер.",
+   "s5t": "Оформлення соцмереж",
+   "s5d": "Зберу аватар, обкладинки та графіку постів в одному стилі.",
+   "s6t": "Картки товару та рекламні банери",
+   "s6d": "Покажу товар і його головні переваги в одному макеті.",
+   "s7t": "Створення сайтів",
+   "s7d": "Зроблю візитку, лендінг або багатосторінковий сайт під телефон і комп’ютер.",
+   "s8t": "Індивідуальні завдання та пакети",
+   "s8d": "Об’єднаю кілька послуг в одне замовлення з погодженим складом робіт.",
+   "fTask": "Ціна за завданням",
+   "fCustom": "Індивідуально",
+   "mEyebrow": "Напрями",
+   "mH1": "Три фокуси.",
+   "mH2": "Одна система.",
+   "pEyebrow": "Прайс у гривнях",
+   "pH1": "Вартість",
+   "pH2": "робіт.",
+   "pNote": "Ціни стартові. Підсумок залежить від обсягу, складності та матеріалів, його погодимо до початку роботи.",
+   "thService": "Послуга",
+   "thPrice": "Вартість",
+   "r1": "Картка товару",
+   "r2": "Аватарка",
+   "r3": "Прев’ю для відео",
+   "r4": "Шапка / банер",
+   "r5": "Постер / обкладинка",
+   "r6": "Рекламний банер",
+   "r8": "Логотип",
+   "r9": "Лого-анімація",
+   "r10": "Сайт-візитка",
+   "r11": "Лендінг під ключ",
+   "r12": "Багатосторінковий сайт",
+   "aH": "Складний або масштабний проєкт?",
+   "aP": "Ціна обговорюється індивідуально.",
+   "aBtn": "Обговорити умови",
+   "oEyebrow": "Замовлення",
+   "oH1": "Є завдання?",
+   "oH2": "Обговоримо.",
+   "oP": "Напишіть, який потрібен результат, де використовуватиметься дизайн і які матеріали вже є. Обсяг, строки та вартість погодимо до старту.",
+   "oBtn": "Написати в Telegram",
+   "dEyebrow": "Реквізити",
+   "dH1": "Оплата",
+   "dH2": "замовлення.",
+   "dBanks": "Банки",
+   "dRecipient": "Отримувач",
+   "dName": "Парфьонов Ярослав",
+   "dP": "Реквізити надсилаю в особистому повідомленні після погодження завдання та вартості. Номери карток на сайті не розміщуються.",
+   "dBtn": "Отримати реквізити"
+  },
+  "h": {
+   "m1": "Привіт! Потрібен логотип і обкладинка, від скількох старт?",
+   "m2": "Привіт! Логотип <b>від 700 грн</b>, обкладинка/шапка <b>від 450 грн</b>. Скинь завдання та референси — зберемо.",
+   "m3": "Ок, зараз скину деталі.",
+   "m4": "Чекаю на завдання. Оплата Monobank / PrivatBank після погодження.",
+   "srChat": "Приклад діалогу в Telegram. Замовник: «Привіт! Потрібен логотип і обкладинка, від скількох старт?» HURACAN DESIGN: «Привіт! Логотип від 700 грн, обкладинка або шапка від 450 грн. Скинь завдання та референси — зберемо». Замовник: «Ок, зараз скину деталі». HURACAN DESIGN: «Чекаю на завдання. Оплата Monobank або PrivatBank після погодження»."
+  },
+  "s": {
+   "docTitle": "HURACAN DESIGN — графіка, motion, digital",
+   "docDesc": "HURACAN DESIGN — незалежний графічний та motion-дизайнер. Логотипи, motion, графіка та сайти. Замовлення в Telegram.",
+   "price": "від {n} грн",
+   "pause": "Пауза анімації",
+   "resume": "Продовжити анімацію",
+   "copy": "Скопіювати контакт",
+   "copied": "Скопійовано ✓",
+   "copyRetry": "Скопіювати ще раз",
+   "copyFail": "Не вдалося скопіювати. Скопіюйте вручну: @iamswagking",
+   "typingS": "друкує...",
+   "online": "в мережі"
+  },
+  "a": {
+   "splash": "Huracan Shop. Відкрити сайт",
+   "brandHome": "HURACAN DESIGN — на головну",
+   "brandTop": "HURACAN DESIGN — нагору",
+   "nav": "Основна навігація",
+   "mobNav": "Мобільна навігація",
+   "modeGroup": "Обрати напрям",
+   "lang": "Мова",
+   "menuOpen": "Відкрити меню",
+   "menuClose": "Закрити меню"
+  },
+  "modes": {
+   "graphic": {
+    "title": "Графіка та лого",
+    "text": "Підбираю форму, шрифт і колір, щоб знак упізнавали на аватарці та обкладинці."
+   },
+   "motion": {
+    "title": "Motion та 3D",
+    "text": "Задаю ритм і траєкторію: логотип чи макет перетворюється на коротку сцену."
+   },
+   "digital": {
+    "title": "Сайти та соцмережі",
+    "text": "Вибудовую екран так, щоб пропозиція, ціна й кнопка були одразу."
+   }
+  }
+ },
+ "en": {
+  "t": {
+   "nWorks": "Works",
+   "nServices": "Services",
+   "nPrices": "Prices",
+   "nOrder": "Order",
+   "nPay": "Payment",
+   "cta": "Discuss a project",
+   "splash1": "HURACAN DESIGN · design & motion",
+   "splash2": "Tap to open",
+   "eyebrow": "Graphic & motion designer",
+   "h1a": "Visuals with",
+   "h1b": "character.",
+   "h1c": "Design with purpose.",
+   "heroCopy": "Graphics, animation and websites for your task: from a single mark to a complete visual system.",
+   "btnPrices": "See prices",
+   "metaDirs": "service areas",
+   "metaStart": "starting price",
+   "from": "from",
+   "uah": "UAH",
+   "stageCap": "Sample Telegram chat",
+   "typingW": "typing",
+   "chatPh": "Message",
+   "wEyebrow": "Portfolio on request",
+   "wH1": "Work",
+   "wH2": "examples.",
+   "wPara": "I send examples personally, tailored to your niche and format. Tell me what you need.",
+   "wBtn": "Request on Telegram",
+   "sEyebrow": "8 service areas",
+   "sH1": "Design",
+   "sH2": "services.",
+   "sNote": "Order a single format or combine several into a package.",
+   "s1t": "Logos",
+   "s1d": "I'll draw a mark and a basic visual foundation for different media.",
+   "s2t": "Motion logos",
+   "s2d": "I'll animate your logo: a splash, an intro or a short branded scene.",
+   "s3t": "Motion design",
+   "s3d": "I'll animate graphics for ads and posts to show an idea in motion.",
+   "s4t": "Avatars & covers",
+   "s4d": "I'll style a profile, video or channel: avatar, thumbnail, header, poster.",
+   "s5t": "Social media design",
+   "s5d": "I'll put the avatar, covers and post graphics together in one style.",
+   "s6t": "Product cards & ad banners",
+   "s6d": "I'll show the product and its key benefits in a single layout.",
+   "s7t": "Website design",
+   "s7d": "I'll build a business-card site, landing page or multi-page site for phone and desktop.",
+   "s8t": "Custom tasks & packages",
+   "s8d": "I'll combine several services into one order with an agreed scope of work.",
+   "fTask": "Price per task",
+   "fCustom": "Custom",
+   "mEyebrow": "Focus areas",
+   "mH1": "Three focuses.",
+   "mH2": "One system.",
+   "pEyebrow": "Price list in UAH",
+   "pH1": "Cost",
+   "pH2": "of work.",
+   "pNote": "Prices are starting prices. The final cost depends on scope, complexity and materials and is agreed before work begins.",
+   "thService": "Service",
+   "thPrice": "Price",
+   "r1": "Product card",
+   "r2": "Avatar",
+   "r3": "Video thumbnail",
+   "r4": "Header / banner",
+   "r5": "Poster / cover",
+   "r6": "Ad banner",
+   "r8": "Logo",
+   "r9": "Logo animation",
+   "r10": "Business-card site",
+   "r11": "Turnkey landing page",
+   "r12": "Multi-page website",
+   "aH": "A complex or large-scale project?",
+   "aP": "The price is discussed individually.",
+   "aBtn": "Discuss terms",
+   "oEyebrow": "Order",
+   "oH1": "Got a task?",
+   "oH2": "Let's talk.",
+   "oP": "Tell me what result you need, where the design will be used and what materials you already have. Scope, deadlines and cost are agreed before the start.",
+   "oBtn": "Message on Telegram",
+   "dEyebrow": "Payment details",
+   "dH1": "Order",
+   "dH2": "payment.",
+   "dBanks": "Banks",
+   "dRecipient": "Recipient",
+   "dName": "Parfionov Yaroslav",
+   "dP": "I send the payment details in a private message after the task and price are agreed. Card numbers are not published on the site.",
+   "dBtn": "Get payment details"
+  },
+  "h": {
+   "m1": "Hi! I need a logo and a cover — what are your starting prices?",
+   "m2": "Hi! Logo <b>from 700 UAH</b>, cover/header <b>from 450 UAH</b>. Send the task and references — we'll put it together.",
+   "m3": "OK, I'll send the details now.",
+   "m4": "Waiting for the task. Payment via Monobank / PrivatBank after approval.",
+   "srChat": "Sample Telegram chat. Client: “Hi! I need a logo and a cover — what are your starting prices?” HURACAN DESIGN: “Hi! Logo from 700 UAH, cover or header from 450 UAH. Send the task and references — we’ll put it together.” Client: “OK, I’ll send the details now.” HURACAN DESIGN: “Waiting for the task. Payment via Monobank or PrivatBank after approval.”"
+  },
+  "s": {
+   "docTitle": "HURACAN DESIGN — graphics, motion, digital",
+   "docDesc": "HURACAN DESIGN — independent graphic and motion designer. Logos, motion, graphics and websites. Order via Telegram.",
+   "price": "from {n} UAH",
+   "pause": "Pause animation",
+   "resume": "Resume animation",
+   "copy": "Copy contact",
+   "copied": "Copied ✓",
+   "copyRetry": "Copy again",
+   "copyFail": "Could not copy. Copy manually: @iamswagking",
+   "typingS": "typing...",
+   "online": "online"
+  },
+  "a": {
+   "splash": "Huracan Shop. Open the site",
+   "brandHome": "HURACAN DESIGN — home",
+   "brandTop": "HURACAN DESIGN — back to top",
+   "nav": "Main navigation",
+   "mobNav": "Mobile navigation",
+   "modeGroup": "Choose a focus",
+   "lang": "Language",
+   "menuOpen": "Open menu",
+   "menuClose": "Close menu"
+  },
+  "modes": {
+   "graphic": {
+    "title": "Graphics & logo",
+    "text": "I pick form, typeface and color so the mark is recognizable on an avatar and a cover."
+   },
+   "motion": {
+    "title": "Motion & 3D",
+    "text": "I set rhythm and trajectory: a logo or layout turns into a short scene."
+   },
+   "digital": {
+    "title": "Websites & socials",
+    "text": "I structure the screen so the offer, price and button are visible at once."
+   }
+  }
+ }
+};
+  (() => {
+    const $ = (s, r = document) => r.querySelector(s);
+    const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+    const root = document.documentElement;
+    const LANGS = ['uk', 'ru', 'en'];
+    let lang = 'ru';
+    try { const saved = localStorage.getItem('huracan-lang'); if (LANGS.includes(saved)) lang = saved; } catch (_) {}
+    const ARIA = [['#splash', 'splash'], ['.site-header .brand', 'brandHome'], ['footer .brand', 'brandTop'], ['.nav', 'nav'],
+      ['#mobileNav', 'mobNav'], ['.mode-switch', 'modeGroup'], ['.lang', 'lang']];
+    const reduceQuery = matchMedia('(prefers-reduced-motion: reduce)');
+    const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+    $('#year').textContent = new Date().getFullYear();
+
+    const menuButton = $('#menuToggle');
+    const mobileNav = $('#mobileNav');
+    const setMenu = open => {
+      mobileNav.hidden = !open;
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.setAttribute('aria-label', I18N[lang].a[open ? 'menuClose' : 'menuOpen']);
+    };
+    menuButton.addEventListener('click', () => setMenu(mobileNav.hidden));
+    $$('a', mobileNav).forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !mobileNav.hidden) { setMenu(false); menuButton.focus(); }
+    });
+    addEventListener('resize', () => { if (innerWidth > 700) setMenu(false); }, {passive: true});
+
+    const copyButton = $('#copyContact');
+    const copyStatus = $('#copyStatus');
+    let copyTimer = 0, copyState = 'idle';
+    const legacyCopy = text => {
+      const field = document.createElement('textarea');
+      field.value = text;
+      field.setAttribute('readonly', '');
+      field.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(field);
+      field.select();
+      const ok = document.execCommand('copy');
+      field.remove();
+      copyButton.focus({preventScroll: true});
+      if (!ok) throw new Error('copy failed');
+    };
+    const renderCopy = () => {
+      const s = I18N[lang].s;
+      copyButton.textContent = copyState === 'ok' ? s.copied : copyState === 'err' ? s.copyRetry : s.copy;
+      copyButton.classList.toggle('is-copied', copyState === 'ok');
+      copyStatus.textContent = copyState === 'ok' ? s.copied : copyState === 'err' ? s.copyFail : '';
+      copyStatus.classList.toggle('sr-only', copyState !== 'err');
+    };
+    copyButton.addEventListener('click', async () => {
+      clearTimeout(copyTimer);
+      try {
+        try {
+          if (!navigator.clipboard || !isSecureContext) throw new Error('no clipboard');
+          await navigator.clipboard.writeText('@iamswagking');
+        } catch (_) { legacyCopy('@iamswagking'); }
+        copyState = 'ok';
+        copyTimer = setTimeout(() => { copyState = 'idle'; renderCopy(); }, 2400);
+      } catch (_) { copyState = 'err'; }
+      renderCopy();
+    });
+
+    // Mode data that does not depend on language; titles/texts live in I18N[lang].modes
+    const modes = {
+      graphic: {n:'01', first:'FORM', second:'FIRST', count:'GRAPHIC DESIGN', label:'GRAPHIC', accent:'#C724B1'},
+      motion: {n:'02', first:'TIME', second:'MATTERS', count:'MOTION / 3D', label:'MOTION', accent:'#FF7EE3'},
+      digital: {n:'03', first:'CLEAR', second:'STRUCTURE', count:'DIGITAL DESIGN', label:'DIGITAL', accent:'#9A2AA0'}
+    };
+    const buttons = $$('.mode-button');
+    const modeGrid = $('#modeGrid');
+    const modeWord = $('#modeWord');
+    let curMode = 'graphic', curIndex = 0, manualMode = false, manualAt = 0;
+    // Single place that writes every mode-dependent string: no duplicate updates between mode and language changes.
+    const renderMode = () => {
+      const md = modes[curMode], L = I18N[lang].modes;
+      buttons.forEach(b => {
+        b.textContent = L[b.dataset.mode].title;
+        b.setAttribute('aria-pressed', String(b.dataset.mode === curMode));
+      });
+      Object.entries({wordFirst: md.first, wordSecond: md.second, modeCount: `${md.n} — ${md.count}`,
+        modeDescription: L[curMode].text, cardLabel: md.label, cardIndex: `${md.n}/03`}).forEach(([id, value]) => {
+        const el = document.getElementById(id);
+        if (el.textContent !== value) el.textContent = value;
+      });
+    };
+    const setMode = key => {
+      if (curMode === key) return;
+      curMode = key;
+      modeGrid.dataset.active = key;
+      $('#heroStage').dataset.active = key;
+      modeWord.classList.add('is-resetting');
+      renderMode();
+      void modeWord.offsetWidth;
+      modeWord.classList.remove('is-resetting');
+      [modeGrid, $('#heroStage')].forEach(el => el.style.setProperty('--scene', modes[key].accent));
+    };
+    buttons.forEach(b => b.addEventListener('click', () => { manualMode = true; manualAt = curIndex; setMode(b.dataset.mode); }));
+
+    const messages = $$('#chatFeed .msg:not(.typing)');
+    const typing = $('#typing');
+    const sendButton = $('#sendButton');
+    const chatStatus = $('#chatStatus');
+    const pauseButton = $('#pauseMotion');
+    let chatTimer = 0, step = 0, paused = false, chatVisible = true;
+    const setTyping = on => { typing.hidden = !on; chatStatus.textContent = I18N[lang].s[on ? 'typingS' : 'online']; };
+    const script = [[0, 500], ['type', 900], [1, 1300], [2, 3200], ['type', 1500], [3, 1100], ['reset', 4500]];
+    const runStep = () => {
+      const [action] = script[step];
+      if (action === 'reset') { messages.forEach(m => { m.hidden = true; }); setTyping(false); }
+      else if (action === 'type') setTyping(true);
+      else {
+        setTyping(false); messages[action].hidden = false;
+        if (messages[action].classList.contains('msg-client')) {
+          sendButton.classList.remove('is-sending'); void sendButton.offsetWidth; sendButton.classList.add('is-sending');
+        }
+      }
+      step = (step + 1) % script.length;
+      schedule();
+    };
+    function schedule() {
+      clearTimeout(chatTimer);
+      if (paused || !chatVisible || document.hidden || reduceQuery.matches) return;
+      chatTimer = setTimeout(runStep, script[step][1]);
+    }
+    const showAll = () => { clearTimeout(chatTimer); setTyping(false); messages.forEach(m => { m.hidden = false; }); };
+    const startChat = () => {
+      if (reduceQuery.matches) return showAll();
+      step = 0; setTyping(false); messages.forEach(m => { m.hidden = true; }); schedule();
+    };
+    pauseButton.addEventListener('click', () => {
+      paused = !paused;
+      pauseButton.setAttribute('aria-pressed', String(paused));
+      pauseButton.textContent = I18N[lang].s[paused ? 'resume' : 'pause'];
+      root.classList.toggle('is-paused', paused);
+      schedule();
+    });
+    document.addEventListener('visibilitychange', schedule);
+
+    const stage = $('#heroStage');
+    const scene = $('#scene');
+    const layers = $$('.layer[data-depth]', scene);
+    const [glowA, glowB] = $$('.ambient i');
+    const hero = $('.hero');
+    const progressBar = $('#progress');
+    const heroGlow = $('.stage-glow');
+    const track = $('#focus');
+    const pin = $('.mode-pin', track);
+    const vizObject = $('#vizObject');
+    const orderPanel = $('.order-panel');
+    const keys = Object.keys(modes);
+    const viz = $('.viz');
+    const header = $('.site-header');
+    const geo = {max: 1, headerH: 76, pinH: 0, track: {top: 0, h: 0}, viz: {top: 0, h: 0}, order: {top: 0, h: 0}};
+    let pinned = false, lastPage = -1, lastSig = '', lastThrough = -1, lastDrift = NaN, measureFrame = 0;
+    const absBox = el => { const b = el.getBoundingClientRect(); return {top: b.top + scrollY, h: b.height}; };
+    const updatePin = () => {
+      track.classList.remove('is-pinned');
+      pinned = innerWidth > 950 && !reduceQuery.matches && pin.scrollHeight <= innerHeight - header.offsetHeight;
+      track.classList.toggle('is-pinned', pinned);
+    };
+    // Layout is read here only (resize, fonts, language change, content resize); render() uses cached numbers.
+    const measure = () => {
+      updatePin();
+      geo.headerH = header.offsetHeight;
+      geo.max = Math.max(1, root.scrollHeight - innerHeight);
+      geo.pinH = pin.offsetHeight;
+      geo.track = absBox(track); geo.viz = absBox(viz); geo.order = absBox(orderPanel);
+    };
+    const queueMeasure = () => {
+      cancelAnimationFrame(measureFrame);
+      measureFrame = requestAnimationFrame(() => { measure(); requestRender(); });
+    };
+    const counters = new Map();
+    let frameId = 0, targetX = 0, targetY = 0, px = 0, py = 0, stageVisible = true;
+    const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+    const requestRender = () => { if (!frameId) frameId = requestAnimationFrame(render); };
+
+    function render(now) {
+      frameId = 0;
+      if (reduceQuery.matches) return;
+      let again = false;
+      const sy = scrollY, ih = innerHeight;
+      const page = clamp(sy / geo.max, 0, 1);
+      if (page !== lastPage) {
+        lastPage = page;
+        progressBar.style.transform = `scaleX(${page})`;
+        glowA.style.transform = `translate3d(${-page * 38}vw,${Math.sin(page * Math.PI) * 38}vh,0)`;
+        glowB.style.transform = `translate3d(${Math.sin(page * Math.PI * 2) * 22 + page * 28}vw,${-page * 42}vh,0)`;
+      }
+
+      const trTop = geo.track.top - sy;
+      if (trTop < ih && trTop + geo.track.h > 0) {
+        const index = pinned
+          ? Math.min(2, Math.floor(clamp((geo.headerH - trTop) / Math.max(1, geo.track.h - geo.pinH), 0, 1) * 3))
+          : clamp(Math.floor((ih * .95 - (geo.viz.top - sy + geo.viz.h / 2)) / (ih * .7) * 3), 0, 2);
+        curIndex = index;
+        if (manualMode && index !== manualAt) manualMode = false;   // scrolling to another third hands control back
+        if (!manualMode && curMode !== keys[index]) setMode(keys[index]);
+      } else {
+        manualMode = false;                                          // block left the viewport: drop manual pick
+        if (trTop >= ih) setMode('graphic');                         // above the block: back to the initial state
+      }
+      const through = clamp((ih - trTop) / (ih + geo.track.h), 0, 1);
+      if (through !== lastThrough) {
+        lastThrough = through;
+        vizObject.style.transform = `rotateX(${16 - through * 14}deg) rotateY(${-38 + through * 64}deg)`;
+      }
+      const drift = Math.round((clamp((geo.order.top - sy) / ih, 0, 1) - .5) * -260);
+      if (drift !== lastDrift) { lastDrift = drift; orderPanel.style.setProperty('--drift', `${drift}px`); }
+
+      if (stageVisible) {
+        px += (targetX - px) * .14;
+        py += (targetY - py) * .14;
+        const s = clamp(sy / 600, 0, 1);
+        const k = innerWidth <= 700 ? .5 : 1;
+        const sig = `${px.toFixed(3)}|${py.toFixed(3)}|${s.toFixed(3)}|${k}`;
+        if (sig !== lastSig) {
+          lastSig = sig;
+          heroGlow.style.transform = `translate3d(${s * -50}px,${s * 70}px,0)`;
+          scene.style.transform = `rotateX(${3 - py * 5 + s * 6 * k}deg) rotateY(${-9 + px * 8 + s * 12 * k}deg)`;
+          layers.forEach(layer => {
+            const d = Number(layer.dataset.depth);
+            layer.style.setProperty('--mx', `${px * d * 8 * k}px`);
+            layer.style.setProperty('--my', `${(py * d * 7 - s * (d - .8) * 36) * k}px`);
+            layer.style.setProperty('--tx', `${-py * d * 2.5}deg`);
+            layer.style.setProperty('--ty', `${(px * d * 3 + s * (d - .8) * 5) * k}deg`);
+            if (layer.classList.contains('orbit')) layer.style.setProperty('--tz', `${(s * 70 + px * 14) * d}deg`);
+          });
+        }
+        if (Math.abs(targetX - px) > .002 || Math.abs(targetY - py) > .002) again = true;
+      }
+
+      counters.forEach((start, node) => {
+        const t = clamp((now - (start ?? now)) / 600, 0, 1);
+        if (start === null) counters.set(node, now);
+        node.textContent = Math.round(Number(node.dataset.count) * (1 - Math.pow(1 - t, 3)));
+        if (t === 1) counters.delete(node); else again = true;
+      });
+      if (again) requestRender();
+    }
+
+    const resetMotion = () => {
+      cancelAnimationFrame(frameId); frameId = 0;
+      counters.forEach((_, node) => { node.textContent = node.dataset.count; });
+      counters.clear();
+      [scene, glowA, glowB, heroGlow, vizObject].forEach(el => el.style.removeProperty('transform'));
+      layers.forEach(el => ['--mx', '--my', '--tx', '--ty', '--tz'].forEach(name => el.style.removeProperty(name)));
+      progressBar.style.removeProperty('transform');
+      orderPanel.style.removeProperty('--drift');
+      targetX = targetY = px = py = 0; lastPage = -1; lastSig = ''; lastThrough = -1; lastDrift = NaN;
+    };
+
+    hero.addEventListener('pointermove', e => {
+      if (reduceQuery.matches || !finePointer.matches) return;
+      const r = hero.getBoundingClientRect();
+      targetX = clamp((e.clientX - r.left) / r.width - .5, -.5, .5) * 2;
+      targetY = clamp((e.clientY - r.top) / r.height - .5, -.5, .5) * 2;
+      requestRender();
+    }, {passive: true});
+    hero.addEventListener('pointerleave', () => { targetX = targetY = 0; requestRender(); }, {passive: true});
+    addEventListener('scroll', requestRender, {passive: true});
+    addEventListener('resize', queueMeasure, {passive: true});
+
+    const splash = $('#splash');
+    const splashEvents = ['wheel', 'touchmove', 'scroll', 'keydown', 'hashchange'];
+    let splashTimer = 0, started = false;
+    const startPage = () => {
+      if (started) return;
+      started = true;
+      observeContent();
+      startChat();
+    };
+    const closeSplash = () => {
+      if (splash.classList.contains('is-leaving')) return;
+      clearTimeout(splashTimer); clearTimeout(window.__sp);
+      splashEvents.forEach(name => removeEventListener(name, closeSplash));
+      splash.classList.add('is-leaving');
+      splash.setAttribute('aria-hidden', 'true');
+      splash.tabIndex = -1;
+      splash.blur();
+      setTimeout(() => root.classList.remove('has-splash'), 320);
+      startPage();
+    };
+
+    const show = node => node.classList.add('is-visible');
+    // Safety net for the reveal animation: anything at or above the bottom edge of the viewport is shown,
+    // so fast scrolling or an anchor jump can never leave content at opacity 0.
+    const pending = new Set();
+    const sweep = () => pending.forEach(n => { if (n.getBoundingClientRect().top < innerHeight) { show(n); pending.delete(n); } });
+    let sweepTimer = 0;
+    const queueSweep = () => { clearTimeout(sweepTimer); sweepTimer = setTimeout(sweep, 140); };
+    const observeContent = () => {
+      if (!('IntersectionObserver' in window)) return;
+      new IntersectionObserver(([entry]) => {
+        stageVisible = entry.isIntersecting;
+        chatVisible = entry.isIntersecting;
+        schedule(); requestRender();
+      }).observe(stage);
+      const marquee = $('.marquee');
+      new IntersectionObserver(([entry]) => marquee.classList.toggle('is-off', !entry.isIntersecting)).observe(marquee);
+      if (reduceQuery.matches) return;
+      root.classList.add('motion');
+      const revealer = new IntersectionObserver((entries, o) => {
+        let order = 0;
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          const node = e.target;
+          if (node.classList.contains('stagger')) {
+            const delay = Math.min(order++, 7) * 45;
+            node.style.setProperty('--delay', `${delay}ms`);
+            setTimeout(() => node.style.removeProperty('--delay'), delay + 320);
+          }
+          show(node); pending.delete(node); o.unobserve(node);
+        });
+      }, {threshold: 0, rootMargin: '0px 0px -24px 0px'});
+      $$('.reveal, .stagger, .mask').forEach(n => { pending.add(n); revealer.observe(n); });
+      ['scroll', 'resize', 'hashchange'].forEach(name => addEventListener(name, queueSweep, {passive: true}));
+      const counterObserver = new IntersectionObserver((entries, o) => entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        o.unobserve(e.target);
+        if (reduceQuery.matches) return;
+        counters.set(e.target, null); requestRender();
+      }), {threshold: .8});
+      $$('[data-count]').forEach(n => counterObserver.observe(n));
+    };
+    document.addEventListener('focusin', e => {
+      const hidden = e.target.closest('.reveal, .stagger');
+      if (hidden) show(hidden);
+    });
+    function applyLang(next) {
+      lang = next;
+      const L = I18N[lang];
+      root.lang = lang;
+      document.title = L.s.docTitle;
+      $('meta[name="description"]').content = L.s.docDesc;
+      $$('[data-i]').forEach(n => { const v = L.t[n.dataset.i]; if (n.textContent !== v) n.textContent = v; });
+      $$('[data-ih]').forEach(n => { n.innerHTML = L.h[n.dataset.ih]; });
+      $$('[data-p]').forEach(n => { n.textContent = L.s.price.replace('{n}', n.dataset.p); });
+      ARIA.forEach(([sel, key]) => $$(sel).forEach(n => n.setAttribute('aria-label', L.a[key])));
+      $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+      setMenu(!mobileNav.hidden);
+      pauseButton.textContent = L.s[paused ? 'resume' : 'pause'];
+      setTyping(!typing.hidden);
+      renderCopy();
+      renderMode();
+      try { localStorage.setItem('huracan-lang', lang); } catch (_) {}
+      queueMeasure();
+    }
+    $$('[data-lang]').forEach(b => b.addEventListener('click', () => { if (b.dataset.lang !== lang) applyLang(b.dataset.lang); }));
+    reduceQuery.addEventListener?.('change', () => {
+      if (reduceQuery.matches) { closeSplash(); resetMotion(); root.classList.remove('motion'); showAll(); } else startChat();
+      queueMeasure();
+    });
+    applyLang(lang);
+    measure();
+    document.fonts?.ready.then(queueMeasure);
+    if ('ResizeObserver' in window) new ResizeObserver(queueMeasure).observe(document.body);
+    if (root.classList.contains('has-splash') && !reduceQuery.matches) {
+      root.classList.add('motion');
+      messages.forEach(m => { m.hidden = true; });
+      splash.addEventListener('click', closeSplash);
+      splashEvents.forEach(name => addEventListener(name, closeSplash, {passive: true}));
+      splashTimer = setTimeout(closeSplash, 1500);
+    } else {
+      splash.classList.add('is-leaving');
+      root.classList.remove('has-splash');
+      startPage();
+    }
+    requestRender();
+  })();
+  </script>
+</body>
+</html>
